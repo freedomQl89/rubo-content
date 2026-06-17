@@ -20,5 +20,17 @@
     "定于一尊加载中…",
     "沼气池能量转化中…",
     "扛着200斤赶来了…"
-  ]
+  ],
+  "themeLabels": {
+    "imperial":  { "label": "庆丰帝", "sub": "暗黑帝王" },
+    "winnie":    { "label": "维尼熊", "sub": "蜂蜜暖光" },
+    "blacklist": { "label": "拉清单", "sub": "极暗血色" },
+    "baozi":     { "label": "包子铺", "sub": "暖棕怀旧" },
+    "safe":      { "label": "安全模式", "sub": "中性低调" }
+  },
+  "barButtons": {
+    "roast": "辱一下",
+    "reply": "亲自回复"
+  },
+  "sessionEmptyText": "亲自翻阅，暂无历史对话"
 }
