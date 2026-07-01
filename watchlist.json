@@ -1,0 +1,21 @@
+[
+  { "handle": "MFA_China",        "name": "中国外交部发言人办公室", "category": "official", "note": "外交部机构发言人号；现任发言人毛宁/林剑/郭嘉昆均用此号，无个人号" },
+  { "handle": "SpokespersonCHN",  "name": "华春莹 Hua Chunying",   "category": "official", "note": "前发言人（2025-01 卸任，现副外长），个人号真实" },
+  { "handle": "zlj517",           "name": "赵立坚 Zhao Lijian",    "category": "official", "note": "前“战狼”发言人，已调任；个人号真实（2010 起）" },
+  { "handle": "ChineseEmbinUS",   "name": "中国驻美国大使馆",       "category": "official", "note": "官方使馆号，活跃" },
+  { "handle": "ChineseEmbinUK",   "name": "中国驻英国大使馆",       "category": "official", "note": "官方使馆号，2026 年仍活跃" },
+  { "handle": "ChineseEmbinRus",  "name": "中国驻俄罗斯大使馆",     "category": "official", "note": "官方使馆号（建议确认实时活跃）" },
+  { "handle": "ChinaEUMission",   "name": "中国常驻欧盟使团",       "category": "official", "note": "官方使团号，活跃" },
+  { "handle": "AmbassadeChine",   "name": "中国驻法国大使馆",       "category": "official", "note": "驻巴黎使馆号，活跃" },
+  { "handle": "Chinamission2un",  "name": "中国常驻联合国代表团",   "category": "official", "note": "纽约；2015 起，~17 万粉，活跃" },
+  { "handle": "CHN_UN_NY",        "name": "常驻联合国代表团发言人", "category": "official", "note": "联合国代表团发言人号（2020 起）" },
+  { "handle": "ChinaAmbUN",       "name": "中国常驻联合国代表",     "category": "official", "note": "职位号；现任傅聪（建议确认已换名）" },
+  { "handle": "China_Amb_India",  "name": "许飞鸿 驻印度大使",      "category": "official", "note": "职位号；许飞鸿 2024-05 上任，2026 年活跃" },
+  { "handle": "XHNews",           "name": "新华社（英文）",         "category": "media",    "note": "Xinhua 英文号" },
+  { "handle": "PDChina",          "name": "人民日报（英文）",       "category": "media",    "note": "People's Daily 英文号" },
+  { "handle": "globaltimesnews",  "name": "环球时报（英文）",       "category": "media",    "note": "Global Times 英文号" },
+  { "handle": "CGTNOfficial",     "name": "CGTN 中国国际电视台",    "category": "media",    "note": "央视全球台；活跃" },
+  { "handle": "ChinaDaily",       "name": "中国日报（英文）",       "category": "media",    "note": "China Daily 英文号" },
+  { "handle": "CCTV",             "name": "中国中央电视台",         "category": "media",    "note": "央视号" },
+  { "handle": "HuXijin_GT",       "name": "胡锡进 Hu Xijin",       "category": "media",    "note": "环球时报评论员（前总编）；~58 万粉，活跃" }
+]
